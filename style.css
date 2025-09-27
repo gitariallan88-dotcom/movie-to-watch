@@ -1,0 +1,89 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #34656D;
+    letter-spacing: 4px;
+}
+
+#wrapper{
+    background-color: #eee;
+    max-width: 960px;
+    margin: 40px auto;
+    border-radius: 6px;
+    padding:20px;
+    border: 3px solid 34656D;
+}
+
+#page-banner{
+    background-color: #34656D;
+    padding: 10px 0;
+    text-align: center;
+    color: #fff;
+}
+
+#movie-list, #add-movie{
+    margin: 30px;
+}
+
+#movie-list ul{
+    list-style: none;
+}
+#movie-list ul li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+#movie-list ul li:hover{
+   border-left: #1B3C53 2px solid;
+   background: #f4f4f4;
+}
+
+.delete{
+    background-color: #D2C1B6;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.delete:hover {
+    background: maroon;
+}
+
+#add-movie{
+    width: 400px;
+    margin: 0 auto;
+}
+
+#add-movie input{
+    margin: 20px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    width: 300px;
+    border-radius: 4px;
+}
+
+#add-movie button{
+    background: #34656D; ;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#add-movie button:hover {
+    background: #1B3C53;
+}
